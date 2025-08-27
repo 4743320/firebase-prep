@@ -1,0 +1,328 @@
+[
+  {
+    "id": "q1",
+    "passage": "Damage from tropical storms is more often caused by flood water than by high winds. The storms push a wall of water, called a storm surge, ahead of them that washes over coastal land. Flooding can be ______ when the storm surge arrives at high tide, when water levels on the coasts are already at their highest for that day.",
+    "question": "Which choice completes the text with the most logical and precise word or phrase?",
+    "options": {
+      "A": "aggravated",
+      "B": "irritated",
+      "C": "improved",
+      "D": "assisted"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "q2",
+    "passage": "Poems written in iambic pentameter consist of lines of 10 syllables, each following a strict unstressed–stressed syllable pattern. Despite the ______ of such a structure, poet Alice Oswald chose to employ iambic pentameter in her free-flowing lyrical expression A Short Story of Falling.",
+    "question": "Which choice completes the text with the most logical and precise word or phrase?",
+    "options": {
+      "A": "autonomy",
+      "B": "liberty",
+      "C": "authority",
+      "D": "restrictions"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "q3",
+    "passage": "Jim Metzner is a sound engineer who has collected sounds of nature from all over the world and shared them with his audiences for over 40 years. He hesitates to describe his work as “capturing” sound because he perceives every recording as a gift ______ the creatures on the planet.",
+    "question": "Which choice completes the text with the most logical and precise word or phrase?",
+    "options": {
+      "A": "taken by him from",
+      "B": "sought by him from",
+      "C": "ascribed to him by",
+      "D": "bestowed upon him by"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "q4",
+    "passage": "Scientists have known for over 50 years that bacteria propel themselves by coiling and uncoiling filaments attached to the cell wall, called flagella, that push the bacteria along like tiny propellers. But flagella are composed of identical protein segments, and strands of identical proteins should simply form a straight structure that can’t create motion. Edward Egelman and an international team have determined that the protein in the flagella has 11 different states and that the precise arrangement of these states is what causes the flagella to coil.",
+    "question": "Which choice best states the function of the underlined portion in the text as a whole?",
+    "options": {
+      "A": "It states the hypothesis Egelman and team investigated.",
+      "B": "It presents the paradox Egelman and team researched and resolved.",
+      "C": "It offers an alternative explanation for the findings of Egelman and team.",
+      "D": "It provides additional context to explain how bacteria move."
+    },
+    "answer": "B"
+  },
+  {
+    "id": "q5",
+    "passage": "The following text is from Louisa May Alcott’s 1877 novel Cousins.",
+    "question": "Which choice best states the function of the underlined portion in the text as a whole?",
+    "options": {
+      "A": "It establishes a contrast with the description of the setting mentioned earlier.",
+      "B": "It provides an example that supports the description of the setting mentioned earlier.",
+      "C": "It sets up the character description presented in the rest of the sentence.",
+      "D": "It introduces a character trait that contrasts with the description in the previous sentence."
+    },
+    "answer": "C"
+  },
+  {
+    "id": "q6",
+    "passage": "Text 1: Cancers start with a mutation in a single cell… Whales have 1,000 times more cells than humans do but have much lower rates of cancer. Text 2: Elephants have 100 times more cells than humans do but have cancer rates that are less than half of human cancer rates.",
+    "question": "Which choice best states the relationship between the two texts?",
+    "options": {
+      "A": "Text 2 provides a supporting point to the main idea of Text 1.",
+      "B": "Text 2 implies a future modification to the main point of Text 1.",
+      "C": "Text 2 illustrates a practical difficulty with the main point of Text 1.",
+      "D": "Text 2 contradicts the main idea of Text 1."
+    },
+    "answer": "A"
+  },
+  {
+    "id": "q7",
+    "passage": "Text 1: Kudzu, an invasive vine, grows rapidly… goats destroy the seeds. Text 2: Using goats to control invasive plants is an important innovation, but it is not a panacea…",
+    "question": "Which choice best states the relationship between the two texts?",
+    "options": {
+      "A": "Text 2 provides a supporting example for the main point of Text 1.",
+      "B": "Text 2 illustrates practical difficulties with the main point of Text 1.",
+      "C": "Text 2 takes a dismissive stance regarding the main point of Text 1.",
+      "D": "Text 2 contradicts the evidence presented in Text 1."
+    },
+    "answer": "B"
+  },
+  {
+    "id": "q8",
+    "passage": "The eminence of the U.S. public university network stretches beyond the United States… Programs, faculty, and students from these schools participate in the global conversation in significant ways, working toward a better future for the planet.",
+    "question": "Which choice best states the main idea of the text?",
+    "options": {
+      "A": "Universities such as UVA and UCLA produce world-class scholars.",
+      "B": "Faculty from foreign universities participate in global conversations.",
+      "C": "U.S. public universities are respected throughout the world.",
+      "D": "Most international students consider UCLA their top school choice."
+    },
+    "answer": "C"
+  },
+  {
+    "id": "q9",
+    "passage": "A new theory may shed light on several phenomena of the planet Saturn… Chrysalis’s destruction may help explain Saturn’s tilt and rings.",
+    "question": "Which choice best states the main idea of the text?",
+    "options": {
+      "A": "A new astronomical theory concerns Saturn’s former moon Chrysalis that crashed into the planet.",
+      "B": "The exact date of Saturn’s formation is undetermined.",
+      "C": "Scientists have a possible understanding of Saturn’s rings and tilt based on a new moon theory.",
+      "D": "Saturn’s former moon Chrysalis is believed to have influenced Saturn’s tilt."
+    },
+    "answer": "C"
+  },
+  {
+    "id": "q10",
+    "passage": "One theory about the cause of honeybee colony collapse disorder points to pesticides… Some researchers theorize that the interaction of two or more pesticides could cause an entire colony to collapse.",
+    "question": "According to the passage, how do some researchers theorize pesticides impact colony collapse disorder?",
+    "options": {
+      "A": "A single pesticide in a hive could damage bees’ navigation skills.",
+      "B": "Unregulated pesticides destroy bees’ honey and cause collapse.",
+      "C": "The interaction of multiple pesticides could cause colony collapse disorder.",
+      "D": "Two specific types of pesticides adhere to bees as they pollinate."
+    },
+    "answer": "C"
+  },
+
+  {
+    "id": "q11",
+    "passage": "From The Prophet by Kahlil Gibran: “For if you bake bread with indifference, you bake a bitter bread that feeds but half man’s hunger.”",
+    "question": "The speaker indicates that which of the following is true when baking bread?",
+    "options": {
+      "A": "The product of the labor will be unsatisfying.",
+      "B": "The loaves will be indifferent about who consumes them.",
+      "C": "Only half of those who eat the bread will become full.",
+      "D": "The bread will be better if baked with love."
+    },
+    "answer": "A"
+  },
+  {
+    "id": "q12",
+    "passage": "Professional line standers are paid to wait in a queue… A journalist claims lobbyist line-standing draws criticism due to concerns it undermines fairness.",
+    "question": "Which choice most directly supports the journalist’s claim?",
+    "options": {
+      "A": "Line-standing is just a paid service like hiring a cook.",
+      "B": "Lobbyists should wait in line themselves like everyone else.",
+      "C": "Line-standing really isn’t a matter of concern to serious politicians.",
+      "D": "Line-standing creates more paid work in our city."
+    },
+    "answer": "B"
+  },
+  {
+    "id": "q13",
+    "passage": "The concept of embodied cognition suggests physical interaction influences meaning… Researchers restrained subjects’ hands and showed them words.",
+    "question": "Which finding would most strongly support the hypothesis?",
+    "options": {
+      "A": "Restrained subjects showed low brain activity for “because” and “although.”",
+      "B": "Restrained subjects showed high brain activity for “because” and “although.”",
+      "C": "Restrained subjects showed less brain activity for “fork” and “chair.”",
+      "D": "Restrained subjects showed the same brain activity for “fork” and “chair.”"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "q14",
+    "passage": "Study about off-world colonies and bone density decline… “Although Mars is often the subject of interest when it comes to colonization, the ______.”",
+    "question": "Which choice most logically completes the text?",
+    "options": {
+      "A": "gravity on Venus is 8.9 kg/m³",
+      "B": "gravity on Mars is 3.7 kg/m³",
+      "C": "gravity on the Moon is 4 kg/m³",
+      "D": "gravity on Mars is a negligible 0.01 kg/m³"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "q15",
+    "passage": "Researchers tested non-action video games for aging adults… Results showed better memory and less distraction.",
+    "question": "Which choice most logically completes the text?",
+    "options": {
+      "A": "Elderly people reducing cognitive decline may live independently longer.",
+      "B": "Video games could completely cure age-related cognitive problems.",
+      "C": "Playing board games has the same effect as video games.",
+      "D": "Too much video gaming would negatively affect cognition."
+    },
+    "answer": "A"
+  },
+  {
+    "id": "q16",
+    "passage": "Françoise Gilot often appeared in Picasso’s paintings… However, Annie Maillis, Gilot’s biographer, claims that Gilot created her own abstract ______ it was important to her to have a voice in her self-image.",
+    "question": "Which choice completes the text so it conforms to Standard English?",
+    "options": {
+      "A": "having",
+      "B": "has",
+      "C": "had",
+      "D": "have"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "q17",
+    "passage": "John Titor, a self-proclaimed time traveler, revealed an obscure hidden feature of a 1970s computer model, ______.",
+    "question": "Which choice completes the text correctly?",
+    "options": {
+      "A": "which served as proof of his apparent claims.",
+      "B": "which served as apparent proof of his claims.",
+      "C": "which served as apparent proof of his claims?",
+      "D": "which served as proof of his apparent claims?"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "q18",
+    "passage": "Maryam Mirzakhani was renowned for contributions in Ergodic theory, hyperbolic geometry, moduli spaces, and symplectic ______ the prestigious Fields Medal, the first woman to do so.",
+    "question": "Which choice completes the text correctly?",
+    "options": {
+      "A": "geometry she",
+      "B": "geometry, she",
+      "C": "geometry: She",
+      "D": "geometry and she"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "q19",
+    "passage": "The cherimoya fruit contains 60% of daily vitamin C.",
+    "question": "Which choice completes the sentence?",
+    "options": {
+      "A": "it’s",
+      "B": "its",
+      "C": "your",
+      "D": "their"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "q20",
+    "passage": "Ibn Khaldun describes asabiyyah as possessing a life cycle that, like the life cycle of birds and beasts, ______.",
+    "question": "Which choice completes the text?",
+    "options": {
+      "A": "have",
+      "B": "has",
+      "C": "had",
+      "D": "having"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "q21",
+    "passage": "The difficulties, challenges, and triumphs of real life are becoming less common as the subjects of popular ______ instead, escapist tales of fantastical lands prevail.",
+    "question": "Which choice completes the text?",
+    "options": {
+      "A": "novels;",
+      "B": "novels",
+      "C": "novels,",
+      "D": "novels and"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "q22",
+    "passage": "The Jubalaires incorporated rhyming verses into their gospel ______ together to create a new type of music that would eventually become rap.",
+    "question": "Which choice completes the text?",
+    "options": {
+      "A": "music harmonized",
+      "B": "music harmonized,",
+      "C": "music, harmonized,",
+      "D": "music, harmonized"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "q23",
+    "passage": "Astronauts and spacecraft, would ______ almost certainly collide with micrometeorites, which are more common.",
+    "question": "Which choice completes the text with the most logical transition?",
+    "options": {
+      "A": "therefore,",
+      "B": "on the other hand,",
+      "C": "moreover,",
+      "D": "in fact,"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "q24",
+    "passage": "Researchers in the RIPE project developed bioengineering that improved photosynthesis… ______ these results, researchers hope further applications will help mitigate hunger.",
+    "question": "Which choice completes the text with the most logical transition?",
+    "options": {
+      "A": "Despite",
+      "B": "In addition to",
+      "C": "Exemplifying",
+      "D": "In light of"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "q25",
+    "passage": "Admiral Zheng He led naval expeditions, but after threats from Mongols, the Ming shifted to terrestrial defenses, and ______ major voyages did not continue after the 1430s.",
+    "question": "Which choice completes the text with the most logical transition?",
+    "options": {
+      "A": "Therefore,",
+      "B": "Nevertheless,",
+      "C": "Similarly,",
+      "D": "Initially,"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "q26",
+    "passage": "Student notes about Romero Britto’s Mona Cat and World Cup poster.",
+    "question": "The student wants to emphasize a difference between Britto’s two works. Which choice achieves this?",
+    "options": {
+      "A": "Both use bright colors: Mona Cat shows a blue cat; World Cup poster has rainbow stars.",
+      "B": "Britto’s work reflects both pop art and cubism.",
+      "C": "Although Britto was born in Brazil, he paints in Miami.",
+      "D": "Mona Cat portrays a cartoon cat in a gown, while the World Cup poster depicts a rainbow soccer ball comet."
+    },
+    "answer": "D"
+  },
+  {
+    "id": "q27",
+    "passage": "Student notes about ancient Egyptian letters from Nehesu and Heqanakht.",
+    "question": "The student wants to emphasize a similarity between the two groups of letters. Which choice achieves this?",
+    "options": {
+      "A": "The Nehesu letters were written by a general; Heqanakht letters by a priest.",
+      "B": "Ancient Egyptian personal letters were written by literate elites.",
+      "C": "Both address household concerns: Nehesu on missing grain, Heqanakht on food rations.",
+      "D": "The Nehesu letters discuss missing grain sacks; Heqanakht letters discuss property management."
+    },
+    "answer": "C"
+  }
+]
+

@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1,
+    "passage": "",
+    "question": "\\text{A strawberry farm charges } \\$10 \\text{ entry + } \\$3 \\text{ per pound picked. Which function gives cost } c(p)?",
+    "options": {
+      "A": "c(p) = 3p",
+      "B": "c(p) = 3p + 10",
+      "C": "c(p) = 10p + 3",
+      "D": "c(p) = 10p"
+    },
+    "answer": ""
+  },
+  {
+    "id": 2,
+    "passage": "",
+    "question": "11x - 22 = 4(x - 2). \\text{ What is } 2x?",
+    "options": {
+      "A": "2",
+      "B": "20",
+      "C": "4",
+      "D": "40"
+    },
+    "answer": ""
+  },
+  {
+    "id": 3,
+    "passage": "",
+    "question": "\\text{An Internet service charges an initial membership fee plus a fixed monthly cost (graph shown). What is the fixed cost per month?}",
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "30",
+      "D": "50"
+    },
+    "answer": ""
+  },
+  {
+    "id": 4,
+    "passage": "",
+    "question": "\\text{If } x - y = 6, \\text{ what is } x^2 - 2xy + y^2?",
+    "options": {
+      "A": "0",
+      "B": "6",
+      "C": "24",
+      "D": "36"
+    },
+    "answer": ""
+  },
+  {
+    "id": 5,
+    "passage": "",
+    "question": "\\text{Which of the following is the equation of the line shown? If } y=8, \\text{ what is } x?",
+    "options": {
+      "A": "5",
+      "B": "24",
+      "C": "512"
+    },
+    "answer": ""
+  },
+  {
+    "id": 6,
+    "passage": "",
+    "question": "\\text{A delivery van travels 30 mph for 8 hours daily. How many miles in 6 days?}",
+    "options": {},
+    "answer": ""
+  },
+  {
+    "id": 7,
+    "passage": "",
+    "question": "\\text{The graph of } y = x^2 - x - 2 \\text{ is shown. What is the sum of the roots?}",
+    "options": {},
+    "answer": ""
+  },
+  {
+    "id": 8,
+    "passage": "",
+    "question": "\\text{A rectangle has width } 2a. \\text{ Length is 3.5 times width. What is perimeter?}",
+    "options": {
+      "A": "5.5a",
+      "B": "9a",
+      "C": "11a",
+      "D": "18a"
+    },
+    "answer": ""
+  },
+  {
+    "id": 9,
+    "passage": "",
+    "question": "\\text{A puppy weighs 10 lbs initially, grows 35\\% monthly. About how much after 4 months?}",
+    "options": {
+      "A": "13.5",
+      "B": "24",
+      "C": "33",
+      "D": "150"
+    },
+    "answer": ""
+  },
+  {
+    "id": 10,
+    "passage": "",
+    "question": "\\text{Circle with center C, } \\angle B = 37^{\\circ}. \\text{ Radius length?}",
+    "options": {
+      "A": "15 \\sin 37^{\\circ}",
+      "B": "15 \\tan 37^{\\circ}",
+      "C": "15 \\cos 37^{\\circ}",
+      "D": "15 \\tan 53^{\\circ}"
+    },
+    "answer": ""
+  },
+  {
+    "id": 11,
+    "passage": "",
+    "question": "\\text{If } xy = 3, \\ y = z, \\ z = 6, \\text{ what is } x?",
+    "options": {
+      "A": "1/2",
+      "B": "2"
+    },
+    "answer": ""
+  },
+  {
+    "id": 12,
+    "passage": "",
+    "question": "\\text{If } -4x + 46 < x - 4, \\text{ what is the minimum value of } x?",
+    "options": {},
+    "answer": ""
+  },
+  {
+    "id": 13,
+    "passage": "",
+    "question": "\\text{Insect larva mass grows linearly from 10 g at } t=0 \\text{ to 14 g at } t=48h. \\text{ Mass at } t=6h?",
+    "options": {
+      "A": "10.5",
+      "B": "12.5",
+      "C": "13",
+      "D": "14"
+    },
+    "answer": ""
+  },
+  {
+    "id": 14,
+    "passage": "",
+    "question": "3x^2 - 6x = 2x. \\text{ What is product of solutions?}",
+    "options": {
+      "A": "6",
+      "B": "36",
+      "C": "5",
+      "D": "16"
+    },
+    "answer": ""
+  },
+  {
+    "id": 15,
+    "passage": "",
+    "question": "2x^2 + 16x + 2 = 0. \\text{ (Options truncated in scan)}",
+    "options": {},
+    "answer": ""
+  },
+  {
+    "id": 16,
+    "passage": "",
+    "question": "2x^2 - x - 15 = 0. \\text{ Which is a possible value of } x?",
+    "options": {
+      "A": "2",
+      "B": "5"
+    },
+    "answer": ""
+  },
+  {
+    "id": 17,
+    "passage": "",
+    "question": "\\text{Max's current commute = 9 miles. New expressway = 8 miles. Round trip daily. 20 mpg. How many gallons saved per day?}",
+    "options": {},
+    "answer": ""
+  },
+  {
+    "id": 18,
+    "passage": "",
+    "question": "\\text{Table of values: } x = 0,1,2,3; \\ y = -1,1,7,17. \\text{ Which function models the data?}",
+    "options": {},
+    "answer": ""
+  },
+  {
+    "id": 19,
+    "passage": "",
+    "question": "\\dfrac{3x^2 + 5x - 7}{2x^3 - 1} \\div (2x - 1). \\text{ Simplify.}",
+    "options": {},
+    "answer": ""
+  }
+]
+
+
+
+
+

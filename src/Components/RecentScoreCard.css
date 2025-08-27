@@ -1,0 +1,25 @@
+.recent-score-card {
+  max-width: 300px;
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.recent-score-card:hover {
+  transform: scale(1.03);
+}
+
+.recent-score-card h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.recent-score-card p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "passage": "",
+    "question": "x^2 \\ - \\ 12x \\ + \\ 27 \\ = \\ 0",
+    "options": {
+      "A": "x \\ = \\ 3 \\ \\text{or} \\ x \\ = \\ 9",
+      "B": "x \\ = \\ 6 \\ \\text{only}",
+      "C": "x \\ = \\ -3 \\ \\text{or} \\ x \\ = \\ -9",
+      "D": "\\text{No real solution}"
+    },
+    "answer": "A"
+  },
+  {
+    "id": 2,
+    "passage": "",
+    "question": "y \\ = \\ x \\ + \\ 1 \\quad \\text{and} \\quad y \\ = \\ x^2 \\ + \\ x",
+    "options": {
+      "A": "-1",
+      "B": "0",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": "A"
+  },
+  {
+    "id": 3,
+    "passage": "",
+    "question": "7m \\ = \\ 5n \\ + \\ p \\quad \\text{What is } n \\text{ in terms of } m \\text{ and } p?",
+    "options": {
+      "A": "n \\ = \\ \\frac{7m \\ + \\ p}{5}",
+      "B": "n \\ = \\ \\frac{7m \\ - \\ p}{5}",
+      "C": "n \\ = \\ \\frac{p \\ - \\ 7m}{5}",
+      "D": "n \\ = \\ \\frac{5m \\ - \\ p}{7}"
+    },
+    "answer": "B"
+  }
+]
